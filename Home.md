@@ -1,1 +1,1 @@
-Welcome to the base wiki!
+Base documentation
